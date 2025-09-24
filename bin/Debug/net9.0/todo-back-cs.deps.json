@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "todo-back-cs/1.0.0": {
+        "runtime": {
+          "todo-back-cs.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "todo-back-cs/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
